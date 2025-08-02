@@ -6,7 +6,7 @@ import { StatisticsCards } from '@/components/organisms/StatisticsCards';
 import { SalesChart } from '@/components/organisms/SalesChart';
 import { FilterPanel } from '@/components/molecules/FilterPanel';
 import { fetchKaggleSalesData, getKagglePieChartData, getKaggleAnalytics } from '@/data/kaggleSalesData';
-import { ChartType, FilterConfig } from '@/types/sales';
+import { ChartType, FilterConfig, SalesData } from '@/types/sales';
 
 export default function DashboardPage() {
   const [chartType, setChartType] = useState<ChartType>('bar');
